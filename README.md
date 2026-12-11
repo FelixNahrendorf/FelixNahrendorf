@@ -28,7 +28,7 @@ Robotics & computer-vision software engineer backed by a hardware background spa
 
 ### Featured work
 
-- **[pixelSplat_Sim2Real](https://github.com/FelixNahrendorf/pixelsplat_Sim2Real)** — extends pixelSplat to generate real-world birds-eye views from six vehicle cameras, trained on synthetic data only and tested zero-shot on nuScenes. My Master's thesis (grade 1.3, TU Berlin).
+- **[pixelSplat_Sim2Real](https://github.com/FelixNahrendorf/pixelsplat_Sim2Real)** — extends pixelSplat to generate real-world birds-eye views from six vehicle cameras, trained on synthetic data only and tested zero-shot on nuScenes. My Master's thesis (grade 1.3 (94%), TU Berlin).
 - **[Sim2Real](https://github.com/FelixNahrendorf/Sim2Real)** — the tooling behind it: camera-pose processing, dataset preparation, domain-gap analysis (FID/KID/LPIPS/PSNR/SSIM), and result visualization.
 
 ### Languages & tools
