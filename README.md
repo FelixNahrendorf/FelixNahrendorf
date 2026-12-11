@@ -17,12 +17,12 @@ Here are some ideas to get you started:
 
 ### About me
 
-Robotics & computer-vision software engineer. I build the perception and 3D computer-vision software that lets machines sense, understand, and act in the physical world — backed by a hardware background spanning mechanics to mechanical engineering.
+Robotics & computer-vision software engineer backed by a hardware background spanning mechanics to mechanical engineering.
 
 - 💻 **Perception & ML** — computer vision, deep learning, 3D reconstruction / novel-view synthesis, robotics
 - ⚙️ **Hardware & simulation** — mechanical engineering, prototyping
 
-### Current focus
+### Last Project
 
 - 🚗 Implementing and benchmarking generative 3D novel-view synthesis for autonomous-driving perception
 
